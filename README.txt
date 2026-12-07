@@ -35,9 +35,13 @@ Javoblar kaliti rasmiy "Al_Aziz_50_javoblar.docx" hujjati asosida `app.py` ichid
 3. Service -> Variables bo'limiga qo'shing:
    - `BOT_TOKEN` = BotFather bergan token
    - `ADMIN_ID` = adminning Telegram ID raqami
-4. Natijalar o'chib ketmasligi uchun Service'ga Volume qo'shing (Mount path: `/data`). Bot natijalarni avtomatik shu yerga yozadi.
+4. Natijalarni saqlash uchun Postgres qo'shing: loyiha ichida "+ Create" -> Database -> PostgreSQL.
+   Keyin bot Service'ining Variables bo'limida "Add Variable Reference" orqali `DATABASE_URL` = `${{Postgres.DATABASE_URL}}` qo'shing.
+   Bot birinchi ishga tushganda `results` jadvalini o'zi yaratadi. Volume endi shart emas.
 5. Deploy tugagach, loglarda `BOT ISHLADI: @...` yozuvi chiqadi.
 
 Muhim:
 - Bot faqat bitta nusxada ishlashi kerak (`railway.json` da `numReplicas: 1`). Shu token bilan kompyuterda ham botni yoqmang, aks holda Telegram "Conflict" xatosini beradi.
+- Sanalar O'zbekiston vaqtida yoziladi (boshqa zona kerak bo'lsa: `TZ_NAME` o'zgaruvchisi).
+- `DATABASE_URL` berilmasa, natijalar avvalgidek `results.json` fayliga yoziladi.
 - `BOT_TOKEN` berilganda veb-panel ochilmaydi; kompyuterda (START.bat) esa avvalgidek panel ishlaydi.

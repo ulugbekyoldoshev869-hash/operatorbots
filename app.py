@@ -1,6 +1,10 @@
 import json, os, threading, time, urllib.request, urllib.parse
 import http.client, socket, ssl, uuid, zipfile, io
 from datetime import datetime
+try:
+    from zoneinfo import ZoneInfo
+except ImportError:  # juda eski Python
+    ZoneInfo = None
 from xml.sax.saxutils import escape as xml_escape
 from collections import deque
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -145,10 +149,57 @@ def save_config(token, admin_id):
     return cfg
 
 # --- NATIJALARNI SAQLASH VA EXCEL ------------------------------------------
+# DATABASE_URL berilgan bo'lsa (Railway Postgres), natijalar bazaga yoziladi.
+# Aks holda avvalgidek results.json fayliga yoziladi.
 RESULTS_FILE = DATA_DIR / "results.json"
 RESULTS_LOCK = threading.Lock()
+DATABASE_URL = os.environ.get("DATABASE_URL", "").strip()
+_TZ_NAME = os.environ.get("TZ_NAME", "Asia/Tashkent")
 
-def results_read():
+def now_local():
+    """Server qayerda bo'lmasin, sana O'zbekiston vaqtida yoziladi."""
+    if ZoneInfo is not None:
+        try:
+            return datetime.now(ZoneInfo(_TZ_NAME))
+        except Exception:
+            pass
+    return datetime.now()
+
+def _db():
+    import psycopg  # faqat Postgres rejimida kerak
+    return psycopg.connect(DATABASE_URL, autocommit=True, connect_timeout=10)
+
+def db_init():
+    """Jadvalni yaratadi; results.json dagi eski natijalarni bir marta ko'chiradi."""
+    with _db() as conn:
+        conn.execute("""
+            CREATE TABLE IF NOT EXISTS results (
+                id          SERIAL PRIMARY KEY,
+                telegram_id BIGINT NOT NULL,
+                name        TEXT NOT NULL,
+                category    TEXT NOT NULL,
+                correct     INTEGER NOT NULL,
+                wrong       INTEGER NOT NULL,
+                percent     NUMERIC(5,1) NOT NULL,
+                answers     TEXT,
+                date        TEXT NOT NULL,
+                created_at  TIMESTAMPTZ NOT NULL DEFAULT now()
+            )""")
+        empty = conn.execute("SELECT NOT EXISTS (SELECT 1 FROM results)").fetchone()[0]
+        old = _json_read() if empty else []
+        for r in old:
+            _db_insert(conn, r)
+        if old:
+            print(f"results.json dan {len(old)} ta eski natija bazaga ko'chirildi.")
+
+def _db_insert(conn, row):
+    conn.execute(
+        "INSERT INTO results (telegram_id, name, category, correct, wrong, percent, answers, date) "
+        "VALUES (%s, %s, %s, %s, %s, %s, %s, %s)",
+        (row.get("telegram_id"), row.get("name", ""), row.get("category", ""), row.get("correct", 0),
+         row.get("wrong", 0), row.get("percent", 0), row.get("answers"), row.get("date", "")))
+
+def _json_read():
     if RESULTS_FILE.exists():
         try:
             return json.loads(RESULTS_FILE.read_text(encoding="utf-8"))
@@ -156,9 +207,25 @@ def results_read():
             return []
     return []
 
+def results_read():
+    if DATABASE_URL:
+        with _db() as conn:
+            cur = conn.execute("SELECT telegram_id, name, category, correct, wrong, percent, answers, date "
+                               "FROM results ORDER BY id")
+            cols = [c.name for c in cur.description]
+            rows = [dict(zip(cols, r)) for r in cur.fetchall()]
+        for r in rows:
+            r["percent"] = float(r["percent"])
+        return rows
+    return _json_read()
+
 def result_save(row):
+    if DATABASE_URL:
+        with _db() as conn:
+            _db_insert(conn, row)
+        return
     with RESULTS_LOCK:
-        rows = results_read()
+        rows = _json_read()
         rows.append(row)
         tmp = RESULTS_FILE.with_suffix(".tmp")
         tmp.write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -238,7 +305,7 @@ def send_excel(token, chat_id):
         send(token, chat_id, "Hozircha birorta ham test natijasi yo‘q.")
         return
     data = build_xlsx(rows)
-    fname = f"natijalar_{datetime.now().strftime('%Y-%m-%d_%H-%M')}.xlsx"
+    fname = f"natijalar_{now_local().strftime('%Y-%m-%d_%H-%M')}.xlsx"
     api(token, "sendDocument",
         {"chat_id": chat_id, "caption": f"📊 Test natijalari: {len(rows)} ta"},
         timeout=60,
@@ -294,7 +361,7 @@ def finish(token, chat_id, cfg):
         result_save({"telegram_id": chat_id, "name": name, "category": category,
                      "correct": correct, "wrong": wrong, "percent": percent,
                      "answers": "".join(s["answers"]),
-                     "date": datetime.now().strftime("%Y-%m-%d %H:%M")})
+                     "date": now_local().strftime("%Y-%m-%d %H:%M")})
     except Exception as e:
         print("Natijani saqlashda xato:", e)
     # Holatni darhol tozalaymiz: keyingi xabar yuborishda xato bo'lsa ham
@@ -544,7 +611,17 @@ class Handler(BaseHTTPRequestHandler):
 def run_server_mode(token, admin_id):
     """Railway (yoki boshqa server) rejimi: veb-panelsiz, muhit o'zgaruvchilari bilan."""
     print("Server rejimi: bot BOT_TOKEN va ADMIN_ID muhit o'zgaruvchilaridan ishga tushmoqda.")
-    print("Natijalar fayli:", RESULTS_FILE)
+    if DATABASE_URL:
+        print("Natijalar Postgres bazasiga saqlanadi.")
+        while True:
+            try:
+                db_init()
+                break
+            except Exception as e:
+                print("Bazaga ulanib bo'lmadi, 5 soniyadan keyin qayta urinamiz:", e)
+                time.sleep(5)
+    else:
+        print("Natijalar fayli:", RESULTS_FILE)
     while True:
         try:
             print(start_bot(token, admin_id, persist=False))
@@ -556,6 +633,8 @@ def run_server_mode(token, admin_id):
 
 def run_local_mode():
     print("AL-AZIZ ACADEMY bot paneli: http://127.0.0.1:8000")
+    if DATABASE_URL:
+        db_init()
     saved = config_read()
     if saved.get("token") and saved.get("admin_id"):
         # Oldin saqlangan sozlama bo'lsa, bot avtomatik ishga tushadi.
