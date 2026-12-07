@@ -1,0 +1,1 @@
+# Faqat Python standart kutubxonalari ishlatiladi; qo‘shimcha paket kerak emas.

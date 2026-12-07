@@ -1,0 +1,502 @@
+[
+  {
+    "number": 1,
+    "question": "Akademiyaga asos solingan aniq sana qaysi?",
+    "options": {
+      "A": "2017-yil 24-iyun",
+      "B": "2018-yil 15-oktabr",
+      "C": "2019-yil 24-iyun",
+      "D": "2018-yil 24-iyun"
+    }
+  },
+  {
+    "number": 2,
+    "question": "O‘quvchisi IELTS 7.5 natija olgan ustoz uchun HR testida qanday mukofot ko‘rsatilgan?",
+    "options": {
+      "A": "1 000 000 so‘m",
+      "B": "1 500 000 so‘m",
+      "C": "2 000 000 so‘m",
+      "D": "5 000 000 so‘m"
+    }
+  },
+  {
+    "number": 3,
+    "question": "O‘quvchi oylik imtihondan 59% oldi. Yo‘riqnomaga ko‘ra u qanday yo‘naltiriladi?",
+    "options": {
+      "A": "Akademiyadan chetlashtiriladi",
+      "B": "Quyi guruhga yo‘naltiriladi",
+      "C": "Natijasi 60% ga yaxlitlanadi",
+      "D": "Keyingi darajaga shartli o‘tkaziladi"
+    }
+  },
+  {
+    "number": 4,
+    "question": "Ota-ona ta’lim sifatidan norozi va masalani muhokama qilishni so‘rayapti. Kimga yo‘naltiriladi?",
+    "options": {
+      "A": "Ma’naviyatchiga",
+      "B": "Operatorga",
+      "C": "G‘aznachiga",
+      "D": "Filial rahbariga"
+    }
+  },
+  {
+    "number": 5,
+    "question": "Avvalgi tashkiliy struktura testiga ko‘ra, o‘quv ishlari bo‘yicha rahbar o‘rinbosari kim?",
+    "options": {
+      "A": "G. Atemkulova",
+      "B": "M. Yoldosheva",
+      "C": "I. Xudoyberganova",
+      "D": "F. Abduqosimova"
+    }
+  },
+  {
+    "number": 6,
+    "question": "Yillik natijalar bo‘yicha avtomobil mukofotiga doir HR testidagi mezon qaysi?",
+    "options": {
+      "A": "20 ta C1 va 40 ta B2",
+      "B": "10 ta C1 va 80 ta B2",
+      "C": "20 ta C1 va 80 ta B2",
+      "D": "10 ta C1 va 40 ta B2"
+    }
+  },
+  {
+    "number": 7,
+    "question": "Yangi o‘quvchi oyning o‘rtasida qo‘shildi. Birinchi oy to‘lovi nimaga asoslanadi?",
+    "options": {
+      "A": "Qo‘shilgan sanadan oy oxirigacha rejalashtirilgan darslar soniga",
+      "B": "O‘quvchining boshlang‘ich bilim darajasiga",
+      "C": "Ustoz belgilagan individual narxga",
+      "D": "Har doim to‘liq oylik summaga"
+    }
+  },
+  {
+    "number": 8,
+    "question": "Oddiy kursda taqvim sababli 14 ta dars rejalashtirildi. To‘lov qanday hisoblanadi?",
+    "options": {
+      "A": "Qo‘shimcha darslar keyingi oy to‘loviga qo‘shiladi",
+      "B": "14 ta dars uchun mutanosib ravishda oshiriladi",
+      "C": "Oxirgi 2 ta dars bekor qilinadi",
+      "D": "Standart oylik to‘lov, qo‘shimcha darslar uchun alohida haq olinmaydi"
+    }
+  },
+  {
+    "number": 9,
+    "question": "O‘quvchi ustozga shaxsiy ijtimoiy tarmog‘i orqali yozdi. HR testidagi qoidaga muvofiq ustoz qanday yo‘l tutishi kerak?",
+    "options": {
+      "A": "O‘quvchi bilan ijtimoiy tarmoq orqali yozishmasligi kerak",
+      "B": "Ota-onasi ruxsat bersa yozishishi mumkin",
+      "C": "Faqat uy vazifasi bo‘yicha yozishishi mumkin",
+      "D": "Faqat dars vaqtida yozishishi mumkin"
+    }
+  },
+  {
+    "number": 10,
+    "question": "Rahbar Stipendiyasining mutlaq g‘olibi uch oyda jami qancha oladi?",
+    "options": {
+      "A": "60 dollar",
+      "B": "10 dollar",
+      "C": "20 dollar",
+      "D": "30 dollar"
+    }
+  },
+  {
+    "number": 11,
+    "question": "Yangi o‘quvchi bilan ishlashning birinchi kundagi to‘g‘ri ketma-ketligi qaysi?",
+    "options": {
+      "A": "Kutib olish – fikr varaqasi – sinov darsi – CRM",
+      "B": "Kutib olish – sinov darsi – fikr varaqasi – CRM",
+      "C": "CRM – sinov darsi – kutib olish – fikr varaqasi",
+      "D": "Sinov darsi – CRM – kutib olish – fikr varaqasi"
+    }
+  },
+  {
+    "number": 12,
+    "question": "Dars 14:00 da boshlansa, ustoz reglamentga ko‘ra eng kechi bilan qachon kelishi kerak?",
+    "options": {
+      "A": "13:45",
+      "B": "14:00",
+      "C": "13:50",
+      "D": "13:55"
+    }
+  },
+  {
+    "number": 13,
+    "question": "O‘quvchi oylik imtihonga tayyor, lekin ruxsatnomasi yo‘q. Qaysi qaror yo‘riqnomaga mos?",
+    "options": {
+      "A": "Ustoz og‘zaki ruxsat bersa kiritiladi",
+      "B": "Ota-onasi rozilik bersa kiritiladi",
+      "C": "Imtihondan keyin ruxsatnoma olinadi",
+      "D": "Ruxsatnomasiz imtihonga kiritilmaydi"
+    }
+  },
+  {
+    "number": 14,
+    "question": "O‘quv ishlari bo‘yicha rahbar o‘rinbosari tasarrufidagi yo‘nalishlar qaysi?",
+    "options": {
+      "A": "Tillar, Kasblar, Abituriyentlar",
+      "B": "Tillar, Sotuv, Marketing",
+      "C": "Kasblar, Moliya, Abituriyentlar",
+      "D": "Tillar, Kasblar, Operatsion boshqaruv"
+    }
+  },
+  {
+    "number": 15,
+    "question": "Kasallik tufayli dars qoldirgan o‘quvchi to‘lovdan chegirma so‘radi. Qanday tartib qo‘llanadi?",
+    "options": {
+      "A": "Tibbiy ma’lumotnoma asosida istisno tariqasida ko‘rib chiqiladi",
+      "B": "Barcha qoldirilgan darslar uchun pul qaytariladi",
+      "C": "Tibbiy ma’lumotnoma bo‘lsa ham ko‘rib chiqilmaydi",
+      "D": "Avtomatik chegirma beriladi"
+    }
+  },
+  {
+    "number": 16,
+    "question": "HR testida xodimlar qo‘shilishi shart bo‘lgan bot qaysi?",
+    "options": {
+      "A": "@hr_jamshid_bot",
+      "B": "@jamshid_hr",
+      "C": "@alaziz_hr",
+      "D": "@hr_academy_bot"
+    }
+  },
+  {
+    "number": 17,
+    "question": "Avvalgi tashkiliy struktura testiga ko‘ra, korxona direktorining birinchi o‘rinbosari kim?",
+    "options": {
+      "A": "Raximjonov Azimjon",
+      "B": "Ortiqaliev Sh.",
+      "C": "Yoldosheva M.",
+      "D": "Xudoyberganova I."
+    }
+  },
+  {
+    "number": 18,
+    "question": "Ustoz 5 000 000 so‘m oylik oladi. HR testidagi maksimal avans foiziga ko‘ra eng ko‘pi bilan qancha avans olishi mumkin?",
+    "options": {
+      "A": "2 000 000 so‘m",
+      "B": "1 500 000 so‘m",
+      "C": "1 000 000 so‘m",
+      "D": "2 500 000 so‘m"
+    }
+  },
+  {
+    "number": 19,
+    "question": "Maktab yoshidagi o‘quvchilarning olimpiada natijalari necha ish kuni ichida jamlanishi kerak?",
+    "options": {
+      "A": "3 ish kuni",
+      "B": "1 ish kuni",
+      "C": "5 ish kuni",
+      "D": "7 ish kuni"
+    }
+  },
+  {
+    "number": 20,
+    "question": "Ustoz kichik yoshdagi o‘quvchilarga qanday shaklda murojaat qilishi kerak?",
+    "options": {
+      "A": "Faqat katta yoshdagilarni sizlab",
+      "B": "Guruh kelishuviga ko‘ra istalgan shaklda",
+      "C": "Yoshidan qat’i nazar, sizlab",
+      "D": "Yoshiga qarab senlab yoki sizlab"
+    }
+  },
+  {
+    "number": 21,
+    "question": "Darsga kelgan o‘quvchining QR-kodi ishlamadi. Ustoz uni kimga yo‘naltiradi?",
+    "options": {
+      "A": "Testologga",
+      "B": "Sifat nazoratchisiga",
+      "C": "Administratorga",
+      "D": "G‘aznachiga"
+    }
+  },
+  {
+    "number": 22,
+    "question": "Filial rahbarlari tashkiliy strukturaning qaysi bo‘limiga mansub?",
+    "options": {
+      "A": "Kadrlar bo‘limi",
+      "B": "Operatsion boshqaruv bo‘limi",
+      "C": "Sotuv bo‘limi",
+      "D": "Moliya bo‘limi"
+    }
+  },
+  {
+    "number": 23,
+    "question": "Asosiy ustoz, yordamchi ustoz va onlayn ustoz vazifalari qaysi javobda mos taqsimlangan?",
+    "options": {
+      "A": "Individual yordam – videodarslar – yangi mavzu",
+      "B": "Bilim nazorati – videodarslar – davomat haqida SMS",
+      "C": "Yangi mavzu va bilim nazorati – individual yordam – videodarslar",
+      "D": "Videodarslar – yangi mavzu – individual yordam"
+    }
+  },
+  {
+    "number": 24,
+    "question": "Uy vazifasi, individual akademik yordam va sayohatlar masalasi bo‘yicha mos mas’ullar qaysi?",
+    "options": {
+      "A": "Administrator – testolog – operator",
+      "B": "Yordamchi ustoz – g‘aznachi – filial rahbari",
+      "C": "Ustoz – yordamchi ustoz – menejer",
+      "D": "Testolog – menejer – administrator"
+    }
+  },
+  {
+    "number": 25,
+    "question": "Avvalgi tashkiliy struktura testiga ko‘ra, Kadrlar bo‘limi rahbari kim?",
+    "options": {
+      "A": "F. Abduqosimova",
+      "B": "J. Sheraliyev",
+      "C": "G. Atemkulova",
+      "D": "Sh. Ortiqaliev"
+    }
+  },
+  {
+    "number": 26,
+    "question": "Yo‘riqnomadagi pedagoglar malakasi va ta’lim metodikasi qaysi javobda mos keltirilgan?",
+    "options": {
+      "A": "IELTS 8.0+, Milliy sertifikat C, faqat onlayn metodika",
+      "B": "IELTS 7.0+, Milliy sertifikat B, faqat mustaqil ta’lim",
+      "C": "IELTS 7.0+, Milliy sertifikat A/A+, CELTA va Finlandiya metodikasi",
+      "D": "IELTS 6.0+, Milliy sertifikat B, faqat an’anaviy metodika"
+    }
+  },
+  {
+    "number": 27,
+    "question": "Yangi yo‘riqnomaga ko‘ra, akademiyaning filiallari nechta hududda joylashgan?",
+    "options": {
+      "A": "5 ta hududda 18 ta filial",
+      "B": "6 ta hududda 18 ta filial",
+      "C": "7 ta hududda 20 ta filial",
+      "D": "6 ta hududda 17 ta filial"
+    }
+  },
+  {
+    "number": 28,
+    "question": "Oddiy va Premium kurslar o‘rtasidagi to‘g‘ri farq qaysi?",
+    "options": {
+      "A": "Oddiy — 5 kun; Premium — 7 kun, faqat grammatika",
+      "B": "Oddiy — 3 kun, bosqichma-bosqich; Premium — 7 kun, jadal va barcha ko‘nikmalarga urg‘u",
+      "C": "Ikkalasida ham 3 kunlik jadval, faqat narx farqlanadi",
+      "D": "Oddiy — 3 kun, jadal; Premium — 5 kun, faqat so‘zlashuv"
+    }
+  },
+  {
+    "number": 29,
+    "question": "Ish haqining maksimal foiz stavkasi va unga doir minimal samarali faoliyat muddati qaysi?",
+    "options": {
+      "A": "40% va kamida 1 yil",
+      "B": "40% va kamida 2 yil",
+      "C": "45% va kamida 3 yil",
+      "D": "50% va kamida 5 yil"
+    }
+  },
+  {
+    "number": 30,
+    "question": "Qaysi lavozim Marketing direktori tarkibiga kirmaydi?",
+    "options": {
+      "A": "Mobilograf",
+      "B": "Dizayner",
+      "C": "Psixolog",
+      "D": "Video maker"
+    }
+  },
+  {
+    "number": 31,
+    "question": "Filial g‘aznachilarining tashkiliy jihatdan mansub bo‘limi qaysi?",
+    "options": {
+      "A": "Sotuv bo‘limi",
+      "B": "Kadrlar bo‘limi",
+      "C": "Moliya bo‘limi",
+      "D": "Operatsion boshqaruv bo‘limi"
+    }
+  },
+  {
+    "number": 32,
+    "question": "Ota-onaga davomat va natijalarni yetkazish, testlar bilan ishlash hamda dars sifatini nazorat qilish mos ravishda kimlarning vazifasi?",
+    "options": {
+      "A": "Testolog – ma’naviyatchi – administrator",
+      "B": "Menejer – yordamchi ustoz – operator",
+      "C": "Administrator – operator – menejer",
+      "D": "Operator – testolog – sifat nazoratchisi"
+    }
+  },
+  {
+    "number": 33,
+    "question": "Qaysi lavozim Kadrlar bo‘limi tarkibiga kiradi?",
+    "options": {
+      "A": "G‘aznachi",
+      "B": "HR rekruter",
+      "C": "Filial rahbari",
+      "D": "Mobilograf"
+    }
+  },
+  {
+    "number": 34,
+    "question": "Darsliklardan foydalanishning metodik jihatdan to‘g‘ri taqsimoti qaysi?",
+    "options": {
+      "A": "Course book — sinfda; Workbook — uyda; Picture Dictionary — so‘zlarni o‘rganish",
+      "B": "Picture Dictionary — asosiy darslik; Course book — uy vazifasi",
+      "C": "Workbook — sinfda; Course book — uyda; Picture Dictionary — imtihonda",
+      "D": "Course book — lug‘at; Workbook — grammatika; Picture Dictionary — davomat"
+    }
+  },
+  {
+    "number": 35,
+    "question": "Oylik imtihonda guruh bo‘yicha birinchi o‘rinni olgan o‘quvchi qanday rag‘batlantiriladi?",
+    "options": {
+      "A": "Bepul xalqaro olimpiada yo‘llanmasi bilan",
+      "B": "Bir oy bepul ta’lim bilan",
+      "C": "Avtomatik Rahbar Stipendiyasi bilan",
+      "D": "Print bo‘limi tayyorlagan sovg‘alar bilan"
+    }
+  },
+  {
+    "number": 36,
+    "question": "O‘quvchi tartibni buzdi. Quyidagi choralar orasida ustoz uchun qat’iyan taqiqlangani qaysi?",
+    "options": {
+      "A": "Uyga vazifani tekshirish",
+      "B": "Jazo sifatida jismoniy mashq qildirish",
+      "C": "Dars qoidasini qayta tushuntirish",
+      "D": "O‘quvchi bilan hurmat asosida suhbatlashish"
+    }
+  },
+  {
+    "number": 37,
+    "question": "O‘tish chegarasi, oylik to‘lov muddati va kassa ish vaqti qaysi javobda to‘liq mos?",
+    "options": {
+      "A": "50%; 15-sanagacha; 09:00–18:00",
+      "B": "70%; 10-sanagacha; 09:00–20:00",
+      "C": "60%; 10-sanagacha; 09:00–18:00",
+      "D": "60%; 15-sanagacha; 09:00–20:00"
+    }
+  },
+  {
+    "number": 38,
+    "question": "Darslar orasida belgilangan tanaffus qancha davom etadi?",
+    "options": {
+      "A": "15 daqiqa",
+      "B": "10 daqiqa",
+      "C": "5 daqiqa",
+      "D": "20 daqiqa"
+    }
+  },
+  {
+    "number": 39,
+    "question": "Standart kursdagi 12 ta dars 90 daqiqadan bo‘lsa, jami necha astronomik soat bo‘ladi?",
+    "options": {
+      "A": "12 soat",
+      "B": "24 soat",
+      "C": "15 soat",
+      "D": "18 soat"
+    }
+  },
+  {
+    "number": 40,
+    "question": "IELTS 7.5 natija olgan o‘quvchining oilasi uchun yo‘riqnomada qanday rag‘bat ko‘rsatilgan?",
+    "options": {
+      "A": "Otasi yoki onasi uchun Umra safariga bepul yo‘llanma",
+      "B": "Har ikkala ota-onasiga bepul sayohat",
+      "C": "O‘quvchiga bir yillik stipendiya",
+      "D": "O‘quvchiga 500 dollar mukofot"
+    }
+  },
+  {
+    "number": 41,
+    "question": "Oylik maoshni tarqatish qaysi muddatdan boshlanadi?",
+    "options": {
+      "A": "Keyingi oyning 1-sanasidan",
+      "B": "Joriy oyning 25-sanasidan",
+      "C": "Keyingi oyning 15-sanasidan",
+      "D": "Joriy oyning oxirgi kunidan"
+    }
+  },
+  {
+    "number": 42,
+    "question": "Filial operatorlari tashkiliy strukturada qaysi bo‘lim tarkibiga kiradi?",
+    "options": {
+      "A": "O‘quv ishlari bo‘limi",
+      "B": "Moliya bo‘limi",
+      "C": "Sotuv bo‘limi",
+      "D": "Marketing bo‘limi"
+    }
+  },
+  {
+    "number": 43,
+    "question": "Ustoz darsni o‘tdi, ammo CRM tizimida guruh yo‘qlamasini bajarmadi. Eski HR testidagi tartibga ko‘ra oqibati qanday?",
+    "options": {
+      "A": "O‘sha dars uchun maosh yozilmaydi",
+      "B": "Keyingi dars yo‘qlamasi bilan qoplanadi",
+      "C": "Oylikdan 10% ushlab qolinadi",
+      "D": "Faqat og‘zaki ogohlantirish beriladi"
+    }
+  },
+  {
+    "number": 44,
+    "question": "Ishga kech qolgan ustoz eski HR testiga ko‘ra nima qilishi kerak?",
+    "options": {
+      "A": "Faqat CRM orqali izoh qoldirishi",
+      "B": "Keyingi darsga oldinroq kelishi",
+      "C": "Faqat og‘zaki uzr so‘rashi",
+      "D": "Summani ko‘rsatgan holda tushuntirish xati yozishi"
+    }
+  },
+  {
+    "number": 45,
+    "question": "Ustoz o‘z darsiga boshqa ustozni qo‘ydi. HR testida zamena bo‘yicha qanday qoida keltirilgan?",
+    "options": {
+      "A": "Zamena mumkin emas; kelinmagan kun uchun oylikdan ushlab qolinadi",
+      "B": "Zamena har qanday holatda ruxsat etiladi",
+      "C": "Dars o‘tilgan bo‘lsa, maosh o‘zgarishsiz qoladi",
+      "D": "Oyiga bir marta zamena uchun haq to‘lanadi"
+    }
+  },
+  {
+    "number": 46,
+    "question": "Qaysi tushuncha HR testida keltirilgan sakkizta korporativ qadriyat tarkibiga kirmaydi?",
+    "options": {
+      "A": "Zavqlanish",
+      "B": "Raqobat",
+      "C": "Muhofaza",
+      "D": "Boshqaruv"
+    }
+  },
+  {
+    "number": 47,
+    "question": "G‘aznachi bilan hisob-kitoblarni solishtirish (sverka) oyiga kamida necha marta bajariladi?",
+    "options": {
+      "A": "1 marta",
+      "B": "2 marta",
+      "C": "3 oyda 1 marta",
+      "D": "Faqat oy yakunida zarurat bo‘lsa"
+    }
+  },
+  {
+    "number": 48,
+    "question": "Akademiyaning oliy maqsadi qaysi javobda to‘liq ifodalangan?",
+    "options": {
+      "A": "Barcha o‘quvchilarni kasbga yo‘naltirish",
+      "B": "Respublikadagi eng yirik ta’lim tarmog‘iga aylanish",
+      "C": "O‘quvchilarni faqat xalqaro imtihonlarga tayyorlash",
+      "D": "Xalqqa ilmda aziz bo‘lgan liderlarni tayyorlash"
+    }
+  },
+  {
+    "number": 49,
+    "question": "Avvalgi tashkiliy struktura testida «Tillar» yo‘nalishiga kiritilmagan til qaysi?",
+    "options": {
+      "A": "Rus tili",
+      "B": "Ingliz tili",
+      "C": "Arab tili",
+      "D": "Nemis tili"
+    }
+  },
+  {
+    "number": 50,
+    "question": "Yo‘riqnomada xalqaro olimpiadalardagi jami ishtiroklar va chempionlik unvonlari soni qanday ko‘rsatilgan?",
+    "options": {
+      "A": "18 marta ishtirok, 30 ta unvon",
+      "B": "15 marta ishtirok, 21 ta unvon",
+      "C": "26 marta ishtirok, 18 ta unvon",
+      "D": "21 marta ishtirok, 26 ta unvon"
+    }
+  }
+]
